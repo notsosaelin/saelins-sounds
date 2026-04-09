@@ -1,0 +1,817 @@
+{
+  "name": "cocoon-jingles",
+  "n3ds": [
+    {
+      "name": "7TH DRAGON III CODE VFD (USA)",
+      "file": "n3ds/7TH DRAGON III CODE VFD (USA).wav"
+    },
+    {
+      "name": "Ace Attorney Trilogy (USA)",
+      "file": "n3ds/Ace Attorney Trilogy (USA).wav"
+    },
+    {
+      "name": "ACE COMBAT AH LEGACY + (USA)",
+      "file": "n3ds/ACE COMBAT AH LEGACY + (USA).wav"
+    },
+    {
+      "name": "Adventure Time ETDBIDK (USA)",
+      "file": "n3ds/Adventure Time ETDBIDK (USA).wav"
+    },
+    {
+      "name": "Adventure Time Hey Ice King (USA) (v1.2.0)",
+      "file": "n3ds/Adventure Time Hey Ice King (USA) (v1.2.0).wav"
+    },
+    {
+      "name": "Animal Crossing - Happy Home Designer (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Animal Crossing - Happy Home Designer (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Animal Crossing - New Leaf (USA) (En,Fr,Es)",
+      "file": "n3ds/Animal Crossing - New Leaf (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Animal Crossing - New Leaf - Welcome Amiibo (USA)",
+      "file": "n3ds/Animal Crossing - New Leaf - Welcome Amiibo (USA).wav"
+    },
+    {
+      "name": "Apollo Justice Ace Attorney (USA) (v0.1.0)",
+      "file": "n3ds/Apollo Justice Ace Attorney (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Attack of the Friday Monsters (USA)",
+      "file": "n3ds/Attack of the Friday Monsters (USA).wav"
+    },
+    {
+      "name": "Attack On Titan Humanity in Chains (USA) (v0.1.0)",
+      "file": "n3ds/Attack On Titan Humanity in Chains (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Azure Striker Gunvolt - Striker Pack (USA)",
+      "file": "n3ds/Azure Striker Gunvolt - Striker Pack (USA).wav"
+    },
+    {
+      "name": "BitTrip Saga (USA)",
+      "file": "n3ds/BitTrip Saga (USA).wav"
+    },
+    {
+      "name": "BOXBOXBOY (USA)",
+      "file": "n3ds/BOXBOXBOY (USA).wav"
+    },
+    {
+      "name": "BOXBOY (USA)",
+      "file": "n3ds/BOXBOY (USA).wav"
+    },
+    {
+      "name": "Bravely Default (USA) (En,Ja,Fr,De,Es,It)",
+      "file": "n3ds/Bravely Default (USA) (En,Ja,Fr,De,Es,It).wav"
+    },
+    {
+      "name": "Bravely Second - End Layer (USA) (En,Fr,Es)",
+      "file": "n3ds/Bravely Second - End Layer (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "BYE-BYE BOXBOY (USA)",
+      "file": "n3ds/BYE-BYE BOXBOY (USA).wav"
+    },
+    {
+      "name": "Captain Toad - Treasure Tracker (USA) (En,Fr,Es)",
+      "file": "n3ds/Captain Toad - Treasure Tracker (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Chibi-Robo Photo Finder (USA) (v1.2.0)",
+      "file": "n3ds/Chibi-Robo Photo Finder (USA) (v1.2.0).wav"
+    },
+    {
+      "name": "Chibi-Robo Zip Lash (USA)",
+      "file": "n3ds/Chibi-Robo Zip Lash (USA).wav"
+    },
+    {
+      "name": "Code Name - STEAM (USA)",
+      "file": "n3ds/Code Name - STEAM (USA).wav"
+    },
+    {
+      "name": "CODE OF PRINCESS (USA) (v0.1.0)",
+      "file": "n3ds/CODE OF PRINCESS (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Cooking Mama - Sweet Shop (USA)",
+      "file": "n3ds/Cooking Mama - Sweet Shop (USA).wav"
+    },
+    {
+      "name": "Cooking Mama 4 - Kitchen Magic (USA) (Rev 1)",
+      "file": "n3ds/Cooking Mama 4 - Kitchen Magic (USA) (Rev 1).wav"
+    },
+    {
+      "name": "Cooking Mama 5 - Bon Appetit (USA)",
+      "file": "n3ds/Cooking Mama 5 - Bon Appetit (USA).wav"
+    },
+    {
+      "name": "CRIMSON SHROUD (USA)",
+      "file": "n3ds/CRIMSON SHROUD (USA).wav"
+    },
+    {
+      "name": "Dementium Remastered (USA)",
+      "file": "n3ds/Dementium Remastered (USA).wav"
+    },
+    {
+      "name": "Detective Pikachu (USA) (En,Ja,Fr,De,Es,It,Zh)",
+      "file": "n3ds/Detective Pikachu (USA) (En,Ja,Fr,De,Es,It,Zh).wav"
+    },
+    {
+      "name": "Donkey Kong Country Returns 3D (USA) (En,Fr,Es)",
+      "file": "n3ds/Donkey Kong Country Returns 3D (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Dragon Ball Fusions (USA)",
+      "file": "n3ds/Dragon Ball Fusions (USA).wav"
+    },
+    {
+      "name": "Dragon Ball Z - Extreme Butoden (USA)",
+      "file": "n3ds/Dragon Ball Z - Extreme Butoden (USA).wav"
+    },
+    {
+      "name": "Dragon Quest Monsters - Joker 3 Professional (JPN)",
+      "file": "n3ds/Dragon Quest Monsters - Joker 3 Professional (JPN).wav"
+    },
+    {
+      "name": "Dragon Quest Monsters 2 Cobi and Tara's M. M. Key",
+      "file": "n3ds/Dragon Quest Monsters 2 Cobi and Tara's M. M. Key.wav"
+    },
+    {
+      "name": "Dragon Quest Monsters Joker 3 (English Patch 1.02)",
+      "file": "n3ds/Dragon Quest Monsters Joker 3 (English Patch 1.02).wav"
+    },
+    {
+      "name": "Dragon Quest Monsters Terry's Wonderland (English Patched)-decrypted",
+      "file": "n3ds/Dragon Quest Monsters Terry's Wonderland (English Patched)-decrypted.wav"
+    },
+    {
+      "name": "Dragon Quest VII - Fragments of the Forgotten Past (USA)",
+      "file": "n3ds/Dragon Quest VII - Fragments of the Forgotten Past (USA).wav"
+    },
+    {
+      "name": "Dragon Quest VIII - Journey of the Cursed King (USA)",
+      "file": "n3ds/Dragon Quest VIII - Journey of the Cursed King (USA).wav"
+    },
+    {
+      "name": "Dream Trigger 3D (World)",
+      "file": "n3ds/Dream Trigger 3D (World).wav"
+    },
+    {
+      "name": "Etrian Mystery Dungeon (USA)",
+      "file": "n3ds/Etrian Mystery Dungeon (USA).wav"
+    },
+    {
+      "name": "Etrian Odyssey 2 Untold - The Fafnir Knight (USA)",
+      "file": "n3ds/Etrian Odyssey 2 Untold - The Fafnir Knight (USA).wav"
+    },
+    {
+      "name": "Etrian Odyssey IV - Legends of the Titan (USA)",
+      "file": "n3ds/Etrian Odyssey IV - Legends of the Titan (USA).wav"
+    },
+    {
+      "name": "Etrian Odyssey Nexus (USA)",
+      "file": "n3ds/Etrian Odyssey Nexus (USA).wav"
+    },
+    {
+      "name": "Etrian Odyssey Untold - The Millennium Girl (USA)",
+      "file": "n3ds/Etrian Odyssey Untold - The Millennium Girl (USA).wav"
+    },
+    {
+      "name": "Etrian Odyssey V - Beyond the Myth (USA)",
+      "file": "n3ds/Etrian Odyssey V - Beyond the Myth (USA).wav"
+    },
+    {
+      "name": "Ever Oasis (USA) (En,Fr,Es)",
+      "file": "n3ds/Ever Oasis (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Fantasy Life (USA)",
+      "file": "n3ds/Fantasy Life (USA).wav"
+    },
+    {
+      "name": "Final Fantasy Explorers (USA)",
+      "file": "n3ds/Final Fantasy Explorers (USA).wav"
+    },
+    {
+      "name": "Fire Emblem Awakening (USA)",
+      "file": "n3ds/Fire Emblem Awakening (USA).wav"
+    },
+    {
+      "name": "Fire Emblem Echoes - Shadows of Valentia (USA) (v0.1.0)",
+      "file": "n3ds/Fire Emblem Echoes - Shadows of Valentia (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Fire Emblem Fates - Birthright (USA)",
+      "file": "n3ds/Fire Emblem Fates - Birthright (USA).wav"
+    },
+    {
+      "name": "Fire Emblem Fates - Conquest (U)",
+      "file": "n3ds/Fire Emblem Fates - Conquest (U).wav"
+    },
+    {
+      "name": "Fire Emblem Fates - Special Edition (USA)",
+      "file": "n3ds/Fire Emblem Fates - Special Edition (USA).wav"
+    },
+    {
+      "name": "Fire Emblem Warriors (USA) (v0.1.0)",
+      "file": "n3ds/Fire Emblem Warriors (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Fossil Fighters Frontier (USA) (v1.3.0)",
+      "file": "n3ds/Fossil Fighters Frontier (USA) (v1.3.0).wav"
+    },
+    {
+      "name": "Freakyforms (USA) (v0.2.0)",
+      "file": "n3ds/Freakyforms (USA) (v0.2.0).wav"
+    },
+    {
+      "name": "Freakyforms Deluxe (USA)",
+      "file": "n3ds/Freakyforms Deluxe (USA).wav"
+    },
+    {
+      "name": "Go Go Kokopolo (USA)",
+      "file": "n3ds/Go Go Kokopolo (USA).wav"
+    },
+    {
+      "name": "Go Go Kokopolo - Harmonious Forest Revenge (USA)",
+      "file": "n3ds/Go Go Kokopolo - Harmonious Forest Revenge (USA).wav"
+    },
+    {
+      "name": "Go Go Kokopolo 3D - Space Recipe For Disaster (USA)",
+      "file": "n3ds/Go Go Kokopolo 3D - Space Recipe For Disaster (USA).wav"
+    },
+    {
+      "name": "GURUMIN 3D (USA) (v0.1.0)",
+      "file": "n3ds/GURUMIN 3D (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Harvest Moon - Skytree Village (USA)",
+      "file": "n3ds/Harvest Moon - Skytree Village (USA).wav"
+    },
+    {
+      "name": "Harvest Moon 3D - A New Beginning (USA)",
+      "file": "n3ds/Harvest Moon 3D - A New Beginning (USA).wav"
+    },
+    {
+      "name": "Harvest Moon 3D - The Lost Valley (USA)",
+      "file": "n3ds/Harvest Moon 3D - The Lost Valley (USA).wav"
+    },
+    {
+      "name": "Harvest Moon 3D - The Tale of Two Towns (USA) (Rev 2)",
+      "file": "n3ds/Harvest Moon 3D - The Tale of Two Towns (USA) (Rev 2).wav"
+    },
+    {
+      "name": "Hey Pikmin (USA)",
+      "file": "n3ds/Hey Pikmin (USA).wav"
+    },
+    {
+      "name": "Hyrule Warriors Legends (USA)",
+      "file": "n3ds/Hyrule Warriors Legends (USA).wav"
+    },
+    {
+      "name": "INAZUMA ELEVEN (USA)",
+      "file": "n3ds/INAZUMA ELEVEN (USA).wav"
+    },
+    {
+      "name": "Kid Icarus - Uprising (USA) (En,Fr,Es)",
+      "file": "n3ds/Kid Icarus - Uprising (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Kingdom Hearts 3D - Dream Drop Distance (USA) (En,Fr)",
+      "file": "n3ds/Kingdom Hearts 3D - Dream Drop Distance (USA) (En,Fr).wav"
+    },
+    {
+      "name": "Kirby - Planet Robobot (USA)",
+      "file": "n3ds/Kirby - Planet Robobot (USA).wav"
+    },
+    {
+      "name": "Kirby - Triple Deluxe (USA) (En,Fr,Es)",
+      "file": "n3ds/Kirby - Triple Deluxe (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Kirby Battle Royale (USA) (En,Ja,Fr,De,Es,It,Nl,Ko) (Rev 2)",
+      "file": "n3ds/Kirby Battle Royale (USA) (En,Ja,Fr,De,Es,It,Nl,Ko) (Rev 2).wav"
+    },
+    {
+      "name": "Kirby Fighters Deluxe (USA)",
+      "file": "n3ds/Kirby Fighters Deluxe (USA).wav"
+    },
+    {
+      "name": "Kirbys Extra Epic Yarn (USA) (En,Fr,Es)",
+      "file": "n3ds/Kirbys Extra Epic Yarn (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "KORG DSN-12 (USA) (v0.1.0)",
+      "file": "n3ds/KORG DSN-12 (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "KORG M01D (USA)",
+      "file": "n3ds/KORG M01D (USA).wav"
+    },
+    {
+      "name": "Langrisser Re-Incarnation - Tensei (USA)",
+      "file": "n3ds/Langrisser Re-Incarnation - Tensei (USA).wav"
+    },
+    {
+      "name": "Laytons Mystery Journey - Katrielle and the Millionaires Conspiracy (USA) (En,Fr,Es)",
+      "file": "n3ds/Laytons Mystery Journey - Katrielle and the Millionaires Conspiracy (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Legend of Legacy, The (USA)",
+      "file": "n3ds/Legend of Legacy, The (USA).wav"
+    },
+    {
+      "name": "Legend of Zelda, The - A Link Between Worlds (USA) (En,Fr,Es)",
+      "file": "n3ds/Legend of Zelda, The - A Link Between Worlds (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Legend of Zelda, The - Majoras Mask 3D (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Legend of Zelda, The - Majoras Mask 3D (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Legend of Zelda, The - Ocarina of Time 3D (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Legend of Zelda, The - Ocarina of Time 3D (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Legend of Zelda, The - Tri Force Heroes (USA) (En,Fr,Es)",
+      "file": "n3ds/Legend of Zelda, The - Tri Force Heroes (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "LIBERATION MAIDEN (USA)",
+      "file": "n3ds/LIBERATION MAIDEN (USA).wav"
+    },
+    {
+      "name": "Lord of Magna Maiden Heaven (USA)",
+      "file": "n3ds/Lord of Magna Maiden Heaven (USA).wav"
+    },
+    {
+      "name": "Luigis Mansion (USA)",
+      "file": "n3ds/Luigis Mansion (USA).wav"
+    },
+    {
+      "name": "Luigis Mansion - Dark Moon (USA) (En,Fr,Es)",
+      "file": "n3ds/Luigis Mansion - Dark Moon (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Mario  Luigi - Dream Team (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Mario  Luigi - Dream Team (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Mario  Luigi - Paper Jam (USA)",
+      "file": "n3ds/Mario  Luigi - Paper Jam (USA).wav"
+    },
+    {
+      "name": "Mario  Luigi - Superstar Saga  Bowsers Minions (USA) (En,Fr,Es)",
+      "file": "n3ds/Mario  Luigi - Superstar Saga  Bowsers Minions (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Mario  Sonic at the London 2012 Olympic Games (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Mario  Sonic at the London 2012 Olympic Games (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Mario  Sonic at the Rio 2016 Olympic Games (USA) (En,Fr,Es)",
+      "file": "n3ds/Mario  Sonic at the Rio 2016 Olympic Games (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Mario and Donkey Kong (USA)",
+      "file": "n3ds/Mario and Donkey Kong (USA).wav"
+    },
+    {
+      "name": "Mario Golf - World Tour (USA) (En,Fr,Es)",
+      "file": "n3ds/Mario Golf - World Tour (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Mario Kart 7 (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Mario Kart 7 (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Mario Luigi - Bowsers Inside Story (USA)",
+      "file": "n3ds/Mario Luigi - Bowsers Inside Story (USA).wav"
+    },
+    {
+      "name": "Mario Party - Island Tour (USA) (En,Fr,Es)",
+      "file": "n3ds/Mario Party - Island Tour (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Mario Party - Star Rush (USA) (En,Fr,Es)",
+      "file": "n3ds/Mario Party - Star Rush (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Mario Party - The Top 100 (USA)",
+      "file": "n3ds/Mario Party - The Top 100 (USA).wav"
+    },
+    {
+      "name": "Mario Sports Superstars (USA)",
+      "file": "n3ds/Mario Sports Superstars (USA).wav"
+    },
+    {
+      "name": "Mario Tennis Open (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Mario Tennis Open (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Mega Man Legacy Collection (USA)",
+      "file": "n3ds/Mega Man Legacy Collection (USA).wav"
+    },
+    {
+      "name": "Metal Gear Solid - Snake Eater 3D (USA) (En,Fr,Es)",
+      "file": "n3ds/Metal Gear Solid - Snake Eater 3D (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Metroid - Samus Returns (USA) (En,Fr,Es)",
+      "file": "n3ds/Metroid - Samus Returns (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Metroid Prime - Federation Force (USA) (En,Fr,Es)",
+      "file": "n3ds/Metroid Prime - Federation Force (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Miitopia (USA) (En,Fr,Es)",
+      "file": "n3ds/Miitopia (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Miitopia Casting Call (USA)",
+      "file": "n3ds/Miitopia Casting Call (USA).wav"
+    },
+    {
+      "name": "Monster Hunter 3 Ultimate (USA) (En,Fr,De,Es,It)",
+      "file": "n3ds/Monster Hunter 3 Ultimate (USA) (En,Fr,De,Es,It).wav"
+    },
+    {
+      "name": "Monster Hunter 4 Ultimate (USA)",
+      "file": "n3ds/Monster Hunter 4 Ultimate (USA).wav"
+    },
+    {
+      "name": "Monster Hunter Generations (USA)",
+      "file": "n3ds/Monster Hunter Generations (USA).wav"
+    },
+    {
+      "name": "Monster Hunter Stories (USA)",
+      "file": "n3ds/Monster Hunter Stories (USA).wav"
+    },
+    {
+      "name": "Nano Assault (World)",
+      "file": "n3ds/Nano Assault (World).wav"
+    },
+    {
+      "name": "Nano Assault EX (USA) (v0.1.0)",
+      "file": "n3ds/Nano Assault EX (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Naruto Powerful Shippuden (USA) (En,Fr,Es)",
+      "file": "n3ds/Naruto Powerful Shippuden (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "New Super Mario Bro 2 (USA) (En,Fr,Es)",
+      "file": "n3ds/New Super Mario Bro 2 (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Nicktoons MLB 3D (World)",
+      "file": "n3ds/Nicktoons MLB 3D (World).wav"
+    },
+    {
+      "name": "Nintendogs  Cats - French Bulldog  New Friends (USA) (En,Fr,Es) (Rev 2)",
+      "file": "n3ds/Nintendogs  Cats - French Bulldog  New Friends (USA) (En,Fr,Es) (Rev 2).wav"
+    },
+    {
+      "name": "Nintendogs  Cats - Golden Retriever  New Friends (USA) (En,Fr,Es) (Rev 2)",
+      "file": "n3ds/Nintendogs  Cats - Golden Retriever  New Friends (USA) (En,Fr,Es) (Rev 2).wav"
+    },
+    {
+      "name": "Nintendogs  Cats - Toy Poodle  New Friends (USA) (En,Fr,Es) (Rev 2)",
+      "file": "n3ds/Nintendogs  Cats - Toy Poodle  New Friends (USA) (En,Fr,Es) (Rev 2).wav"
+    },
+    {
+      "name": "Paper Mario - Sticker Star (USA) (En,Fr,Es)",
+      "file": "n3ds/Paper Mario - Sticker Star (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Persona Q (USA) (v0.1.0)",
+      "file": "n3ds/Persona Q (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Persona Q2 (USA) (v0.1.0)",
+      "file": "n3ds/Persona Q2 (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Picross 3D Round 2 (USA)",
+      "file": "n3ds/Picross 3D Round 2 (USA).wav"
+    },
+    {
+      "name": "PICROSS e (USA) (v0.1.0)",
+      "file": "n3ds/PICROSS e (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "PICROSS e2 (USA)",
+      "file": "n3ds/PICROSS e2 (USA).wav"
+    },
+    {
+      "name": "PICROSS e3 (USA)",
+      "file": "n3ds/PICROSS e3 (USA).wav"
+    },
+    {
+      "name": "PICROSS e4 (USA)",
+      "file": "n3ds/PICROSS e4 (USA).wav"
+    },
+    {
+      "name": "PICROSS e5 (USA)",
+      "file": "n3ds/PICROSS e5 (USA).wav"
+    },
+    {
+      "name": "PICROSS e6 (USA)",
+      "file": "n3ds/PICROSS e6 (USA).wav"
+    },
+    {
+      "name": "PICROSS e7 (USA)",
+      "file": "n3ds/PICROSS e7 (USA).wav"
+    },
+    {
+      "name": "PICROSS e8 (USA)",
+      "file": "n3ds/PICROSS e8 (USA).wav"
+    },
+    {
+      "name": "Pilotwings Resort (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Pilotwings Resort (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Pokemon Alpha Sapphire (USA) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)",
+      "file": "n3ds/Pokemon Alpha Sapphire (USA) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).wav"
+    },
+    {
+      "name": "Pokemon Art Academy (USA) (En,Fr,Es) (Rev 2)",
+      "file": "n3ds/Pokemon Art Academy (USA) (En,Fr,Es) (Rev 2).wav"
+    },
+    {
+      "name": "Pokemon Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+      "file": "n3ds/Pokemon Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko).wav"
+    },
+    {
+      "name": "Pokemon Mystery Dungeon - Gates to Infinity (USA)",
+      "file": "n3ds/Pokemon Mystery Dungeon - Gates to Infinity (USA).wav"
+    },
+    {
+      "name": "Pokemon Omega Ruby (USA) (En,Ja,Fr,De,Es,It,Ko) (Rev 2)",
+      "file": "n3ds/Pokemon Omega Ruby (USA) (En,Ja,Fr,De,Es,It,Ko) (Rev 2).wav"
+    },
+    {
+      "name": "Pokemon Rumble Blast (USA) (Rev 1)",
+      "file": "n3ds/Pokemon Rumble Blast (USA) (Rev 1).wav"
+    },
+    {
+      "name": "Pokemon Rumble World (USA)",
+      "file": "n3ds/Pokemon Rumble World (USA).wav"
+    },
+    {
+      "name": "Pokemon Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+      "file": "n3ds/Pokemon Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko).wav"
+    },
+    {
+      "name": "Pokemon Super Mystery Dungeon (USA)",
+      "file": "n3ds/Pokemon Super Mystery Dungeon (USA).wav"
+    },
+    {
+      "name": "Pokemon Ultra Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+      "file": "n3ds/Pokemon Ultra Moon (USA) (En,Ja,Fr,De,Es,It,Zh,Ko).wav"
+    },
+    {
+      "name": "Pokemon Ultra Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)",
+      "file": "n3ds/Pokemon Ultra Sun (USA) (En,Ja,Fr,De,Es,It,Zh,Ko).wav"
+    },
+    {
+      "name": "Pokemon X (USA) (En,Ja,Fr,De,Es,It,Ko)",
+      "file": "n3ds/Pokemon X (USA) (En,Ja,Fr,De,Es,It,Ko).wav"
+    },
+    {
+      "name": "Pokemon Y (USA) (En,Ja,Fr,De,Es,It,Ko)",
+      "file": "n3ds/Pokemon Y (USA) (En,Ja,Fr,De,Es,It,Ko).wav"
+    },
+    {
+      "name": "Poochy  Yoshis Woolly World (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Poochy  Yoshis Woolly World (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Professor Layton and the Azran Legacy (USA)",
+      "file": "n3ds/Professor Layton and the Azran Legacy (USA).wav"
+    },
+    {
+      "name": "Professor Layton and the Miracle Mask (USA) (Rev 1)",
+      "file": "n3ds/Professor Layton and the Miracle Mask (USA) (Rev 1).wav"
+    },
+    {
+      "name": "Professor Layton vs Phoenix Wright - Ace Attorney (USA) (En,Fr,Es)",
+      "file": "n3ds/Professor Layton vs Phoenix Wright - Ace Attorney (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Project X Zone (USA)",
+      "file": "n3ds/Project X Zone (USA).wav"
+    },
+    {
+      "name": "Project X Zone 2 (USA)",
+      "file": "n3ds/Project X Zone 2 (USA).wav"
+    },
+    {
+      "name": "Puzzle  Dragons Z  Puzzle  Dragons Super Mario Bros Edition (USA)",
+      "file": "n3ds/Puzzle  Dragons Z  Puzzle  Dragons Super Mario Bros Edition (USA).wav"
+    },
+    {
+      "name": "PW AA - Dual Destinies (USA)",
+      "file": "n3ds/PW AA - Dual Destinies (USA).wav"
+    },
+    {
+      "name": "PW AA - Spirit of Justice (USA)",
+      "file": "n3ds/PW AA - Spirit of Justice (USA).wav"
+    },
+    {
+      "name": "Rabbids - Travel in Time 3D (USA) (En,Fr,Es)",
+      "file": "n3ds/Rabbids - Travel in Time 3D (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Rabbids Rumble (USA) (En,Fr,Es,Pt)",
+      "file": "n3ds/Rabbids Rumble (USA) (En,Fr,Es,Pt).wav"
+    },
+    {
+      "name": "Radiant Historia - Perfect Chronology (USA)",
+      "file": "n3ds/Radiant Historia - Perfect Chronology (USA).wav"
+    },
+    {
+      "name": "Regular Show - Mordecai  Rigby in 8-Bit Land (USA)",
+      "file": "n3ds/Regular Show - Mordecai  Rigby in 8-Bit Land (USA).wav"
+    },
+    {
+      "name": "Return to PopoloCrois (USA)",
+      "file": "n3ds/Return to PopoloCrois (USA).wav"
+    },
+    {
+      "name": "Shantae and the Pirates Curse (USA)",
+      "file": "n3ds/Shantae and the Pirates Curse (USA).wav"
+    },
+    {
+      "name": "Shin Megami Tensei - Devil Summoner - Soul Hackers (USA)",
+      "file": "n3ds/Shin Megami Tensei - Devil Summoner - Soul Hackers (USA).wav"
+    },
+    {
+      "name": "Shin Megami Tensei - Devil Survivor 2 - Record Breaker (USA)",
+      "file": "n3ds/Shin Megami Tensei - Devil Survivor 2 - Record Breaker (USA).wav"
+    },
+    {
+      "name": "Shin Megami Tensei - Devil Survivor Overclocked (USA) (Rev 1)",
+      "file": "n3ds/Shin Megami Tensei - Devil Survivor Overclocked (USA) (Rev 1).wav"
+    },
+    {
+      "name": "Shin Megami Tensei - Strange Journey Redux (USA)",
+      "file": "n3ds/Shin Megami Tensei - Strange Journey Redux (USA).wav"
+    },
+    {
+      "name": "Shin Megami Tensei IV (USA)",
+      "file": "n3ds/Shin Megami Tensei IV (USA).wav"
+    },
+    {
+      "name": "Shin Megami Tensei IV - Apocalypse (USA)",
+      "file": "n3ds/Shin Megami Tensei IV - Apocalypse (USA).wav"
+    },
+    {
+      "name": "Shovel Knight (USA)",
+      "file": "n3ds/Shovel Knight (USA).wav"
+    },
+    {
+      "name": "Sonic Boom - Fire  Ice (USA) (En,Fr,Es)",
+      "file": "n3ds/Sonic Boom - Fire  Ice (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Sonic Boom - Shattered Crystal (USA)",
+      "file": "n3ds/Sonic Boom - Shattered Crystal (USA).wav"
+    },
+    {
+      "name": "SONIC GENERATIONS (USA) (v0.0.1)",
+      "file": "n3ds/SONIC GENERATIONS (USA) (v0.0.1).wav"
+    },
+    {
+      "name": "SONIC LOST WORLD (USA) (v0.2.0)",
+      "file": "n3ds/SONIC LOST WORLD (USA) (v0.2.0).wav"
+    },
+    {
+      "name": "Star Fox 64 3D (USA) (En,Fr,Es) (Rev 3)",
+      "file": "n3ds/Star Fox 64 3D (USA) (En,Fr,Es) (Rev 3).wav"
+    },
+    {
+      "name": "Style Savvy Fashion Forward (USA)",
+      "file": "n3ds/Style Savvy Fashion Forward (USA).wav"
+    },
+    {
+      "name": "Style Savvy Styling Star (USA)",
+      "file": "n3ds/Style Savvy Styling Star (USA).wav"
+    },
+    {
+      "name": "Style Savvy Trendsetters (USA)",
+      "file": "n3ds/Style Savvy Trendsetters (USA).wav"
+    },
+    {
+      "name": "Super Mario 3D Land (USA) (En,Fr,Es) (Rev 1)",
+      "file": "n3ds/Super Mario 3D Land (USA) (En,Fr,Es) (Rev 1).wav"
+    },
+    {
+      "name": "Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (Rev 3)",
+      "file": "n3ds/Super Mario Maker for Nintendo 3DS (USA) (En,Fr,Es) (Rev 3).wav"
+    },
+    {
+      "name": "Super Monkey Ball 3D (USA) (En,Fr,Es)",
+      "file": "n3ds/Super Monkey Ball 3D (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Super Smash Bros for Nintendo 3DS (USA) (En,Fr,Es) (Rev 11)",
+      "file": "n3ds/Super Smash Bros for Nintendo 3DS (USA) (En,Fr,Es) (Rev 11).wav"
+    },
+    {
+      "name": "Super Street Fighter IV - 3D Edition (USA) (En,Fr,Es)",
+      "file": "n3ds/Super Street Fighter IV - 3D Edition (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Sushi Striker - The Way of Sushido (USA) (En,Fr,Es)",
+      "file": "n3ds/Sushi Striker - The Way of Sushido (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Tales of the Abyss (USA)",
+      "file": "n3ds/Tales of the Abyss (USA).wav"
+    },
+    {
+      "name": "Team Kirby Clash Deluxe (USA) (v1.1.0)",
+      "file": "n3ds/Team Kirby Clash Deluxe (USA) (v1.1.0).wav"
+    },
+    {
+      "name": "The Legend of Dark Witch (USA)",
+      "file": "n3ds/The Legend of Dark Witch (USA).wav"
+    },
+    {
+      "name": "The Legend of Dark Witch 2 (U)",
+      "file": "n3ds/The Legend of Dark Witch 2 (U).wav"
+    },
+    {
+      "name": "The Legend of Dark Witch 3 (USA) (v0.1.0)",
+      "file": "n3ds/The Legend of Dark Witch 3 (USA) (v0.1.0).wav"
+    },
+    {
+      "name": "Theatrhythm Final Fantasy (USA)",
+      "file": "n3ds/Theatrhythm Final Fantasy (USA).wav"
+    },
+    {
+      "name": "Theatrhythm Final Fantasy - Curtain Call (USA)",
+      "file": "n3ds/Theatrhythm Final Fantasy - Curtain Call (USA).wav"
+    },
+    {
+      "name": "Tomodachi Life (USA) (Rev 1)",
+      "file": "n3ds/Tomodachi Life (USA) (Rev 1).wav"
+    },
+    {
+      "name": "Ultimate NES Remix (USA) (En,Fr,Es)",
+      "file": "n3ds/Ultimate NES Remix (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "WarioWare Gold (USA) (Rev 1)",
+      "file": "n3ds/WarioWare Gold (USA) (Rev 1).wav"
+    },
+    {
+      "name": "Xenoblade Chronicles 3D (USA) (v2.2.0)",
+      "file": "n3ds/Xenoblade Chronicles 3D (USA) (v2.2.0).wav"
+    },
+    {
+      "name": "Yo-Kai Watch (USA)",
+      "file": "n3ds/Yo-Kai Watch (USA).wav"
+    },
+    {
+      "name": "Yo-Kai Watch 2 - Bony Spirits (USA)",
+      "file": "n3ds/Yo-Kai Watch 2 - Bony Spirits (USA).wav"
+    },
+    {
+      "name": "Yo-Kai Watch 2 - Fleshy Souls (USA)",
+      "file": "n3ds/Yo-Kai Watch 2 - Fleshy Souls (USA).wav"
+    },
+    {
+      "name": "Yo-Kai Watch 2 - Psychic Specters (USA) (En,Fr,Es)",
+      "file": "n3ds/Yo-Kai Watch 2 - Psychic Specters (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "Yo-Kai Watch 3 (USA)",
+      "file": "n3ds/Yo-Kai Watch 3 (USA).wav"
+    },
+    {
+      "name": "Yo-Kai Watch Blasters - Red Cat Corps (USA)",
+      "file": "n3ds/Yo-Kai Watch Blasters - Red Cat Corps (USA).wav"
+    },
+    {
+      "name": "Yo-Kai Watch Blasters - White Dog Squad (USA)",
+      "file": "n3ds/Yo-Kai Watch Blasters - White Dog Squad (USA).wav"
+    },
+    {
+      "name": "Yoshis New Island (USA) (En,Fr,Es)",
+      "file": "n3ds/Yoshis New Island (USA) (En,Fr,Es).wav"
+    },
+    {
+      "name": "ZE Virtue's Last Reward (USA) (v1.1.0)",
+      "file": "n3ds/ZE Virtue's Last Reward (USA) (v1.1.0).wav"
+    },
+    {
+      "name": "Zero Escape (USA) (v0.1.0)",
+      "file": "n3ds/Zero Escape (USA) (v0.1.0).wav"
+    }
+  ]
+}
